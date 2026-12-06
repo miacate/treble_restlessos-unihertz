@@ -28,7 +28,7 @@
   <project path="packages/modules/ImsMedia" name="android_packages_modules_ImsMedia" remote="lineage" revision="lineage-24.0" clone-depth="1" />
 
   <!-- cawilliamson: device_phh_treble -->
-  <project path="device/phh/treble" name="android_device_phh_treble" remote="cawilliamson" revision="android-17.0" clone-depth="1" />
+  <project path="device/phh/treble" name="device_unihertz_gargoyle" remote="miacate" revision="main" clone-depth="1" />
 
   <!-- cawilliamson: treble_app -->
   <project path="treble_app" name="android_treble_app" remote="cawilliamson" revision="main" clone-depth="1" />
